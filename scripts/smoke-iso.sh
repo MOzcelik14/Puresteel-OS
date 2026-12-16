@@ -29,7 +29,9 @@ for file in \
     etc/skel/.config/kdeglobals \
     usr/share/sddm/themes/breeze/theme.conf.user \
     usr/local/bin/puresteel-wifi \
-    usr/local/bin/puresteel-desktop-init; do
+    usr/local/bin/puresteel-desktop-init \
+    usr/bin/prism \
+    usr/share/applications/prism.desktop; do
     if ! unsquashfs -cat "$SQUASH" "$file" >/dev/null 2>&1; then
         echo "Missing inside live filesystem: $file" >&2
         exit 1
@@ -78,6 +80,7 @@ expected = {
     "network-manager", "wpasupplicant", "wireless-regdb",
     "firmware-iwlwifi", "firmware-realtek", "firmware-atheros",
     "firmware-brcm80211", "firmware-mediatek",
+    "prism",
 }
 missing = sorted(name for name in expected
                  if not any(p == name for p, _ in installed))

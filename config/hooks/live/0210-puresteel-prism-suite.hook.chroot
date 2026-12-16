@@ -1,0 +1,54 @@
+#!/bin/sh
+set -eu
+
+RELEASE_API="https://api.github.com/repos/MOzcelik14/prism-suite/releases/latest"
+
+echo "[Puresteel] Resolving latest prisM. Suite release..."
+
+TMPDIR="$(mktemp -d)"
+trap 'rm -rf "$TMPDIR"' EXIT
+
+RELEASE_JSON="${TMPDIR}/release.json"
+curl -fsSL --retry 3 --retry-delay 2 \
+    -H "Accept: application/vnd.github+json" \
+    -H "User-Agent: Puresteel-OS-Builder" \
+    -o "$RELEASE_JSON" "$RELEASE_API"
+
+eval "$(python3 - "$RELEASE_JSON" <<'PY'
+import json
+import shlex
+import sys
+
+data = json.load(open(sys.argv[1], encoding="utf-8"))
+assets = data.get("assets", [])
+deb = next((a for a in assets if a.get("name", "").endswith("_amd64.deb")), None)
+sums = next((a for a in assets if a.get("name") == "SHA256SUMS.txt"), None)
+if not deb or not sums:
+    raise SystemExit("Missing _amd64.deb or SHA256SUMS.txt in latest prism-suite release")
+print("PRISM_TAG=" + shlex.quote(data.get("tag_name", "latest")))
+print("PRISM_DEB=" + shlex.quote(deb["name"]))
+print("PRISM_URL=" + shlex.quote(deb["browser_download_url"]))
+print("SUMS_URL=" + shlex.quote(sums["browser_download_url"]))
+PY
+)"
+
+DEB_PATH="${TMPDIR}/${PRISM_DEB}"
+SUMS_PATH="${TMPDIR}/SHA256SUMS.txt"
+
+echo "[Puresteel] Installing prisM. Suite (${PRISM_TAG})..."
+curl -fsSL --retry 3 --retry-delay 2 -o "$DEB_PATH" "$PRISM_URL"
+curl -fsSL --retry 3 --retry-delay 2 -o "$SUMS_PATH" "$SUMS_URL"
+
+EXPECTED_SHA256="$(awk -v name="$PRISM_DEB" '$2 == name { print $1; exit }' "$SUMS_PATH")"
+if [ -z "$EXPECTED_SHA256" ]; then
+    echo "Missing SHA-256 entry for $PRISM_DEB in SHA256SUMS.txt" >&2
+    exit 1
+fi
+printf '%s  %s\n' "$EXPECTED_SHA256" "$DEB_PATH" | sha256sum -c -
+
+apt-get update
+apt-get install --yes --no-install-recommends "$DEB_PATH"
+
+command -v prism >/dev/null
+test -f /usr/share/applications/prism.desktop
+echo "[Puresteel] prisM. Suite ${PRISM_TAG} installed and verified."
