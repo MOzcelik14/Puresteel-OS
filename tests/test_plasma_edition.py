@@ -54,6 +54,17 @@ class PlasmaEditionTests(unittest.TestCase):
                     "org.onlyoffice.desktopeditors"):
             self.assertIn(app, flatpak)
         self.assertIn("flatpak install --system", flatpak)
+        prism_hook = ROOT / "config/hooks/live/0210-puresteel-prism-suite.hook.chroot"
+        self.assertTrue(prism_hook.is_file())
+        self.assertTrue(prism_hook.stat().st_mode & 0o111)
+        prism_text = prism_hook.read_text(encoding="utf-8")
+        self.assertIn("sha256sum -c -", prism_text)
+        self.assertIn("MOzcelik14/prism-suite/releases/latest", prism_text)
+        self.assertIn("SHA256SUMS.txt", prism_text)
+        self.assertIn("_amd64.deb", prism_text)
+        smoke = source("scripts/smoke-iso.sh")
+        self.assertIn("usr/bin/prism", smoke)
+        self.assertIn('"prism"', smoke)
 
     def test_iso_declares_audio_firmware_and_nvidia_tool(self):
         core = source("config/package-lists/puresteel-core.list.chroot")
