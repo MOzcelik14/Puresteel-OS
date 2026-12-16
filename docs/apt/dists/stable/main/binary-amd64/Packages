@@ -1,21 +1,5 @@
 Package: puresteel-base
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
-Priority: optional
-Section: metapackages
-Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: systemd-sysv, network-manager, flatpak, zram-tools, puresteel-platform (>= 2.0.0+git20261114074349.92eb0310fec5-1)
-Filename: pool/main/p/puresteel-base/puresteel-base_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 634
-MD5sum: f4ec93a0a3d8dd6c87b6171cf7eeda8a
-SHA1: 4013518510e3cb24c2a7417945d1ebb2bc8e17a5
-SHA256: 5a9dbaa171d8dadd6377f76c0cd6ab02e5073f59fc662404fcd4501faa08b40b
-SHA512: 91505dfae13c47ce06463b23f8a7dfc396439f631c268b82d83b93600826c6b71f746ab2e22e1eecc95686f536c9504dc4df65ba94bc7d94c57a4ec7378bea34
-Description: Puresteel base system
- Puresteel component metapackage used to keep the distribution roles explicit.
-
-Package: puresteel-base
-Architecture: all
 Version: 2.0.0+git20261121065121.24c47604c6a3-1
 Priority: optional
 Section: metapackages
@@ -30,21 +14,21 @@ SHA512: 822ea22122fbf5fd975996f5ec1d24536c41a85c3d2dbaa863556625d1f0fe0e5b813bf8
 Description: Puresteel base system
  Puresteel component metapackage used to keep the distribution roles explicit.
 
-Package: puresteel-branding
+Package: puresteel-base
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
-Section: admin
+Section: metapackages
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: breeze, kf6-breeze-icon-theme, sddm-theme-breeze
-Filename: pool/main/p/puresteel-branding/puresteel-branding_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 620528
-MD5sum: 9e96cebb97501b8609d1047f0c124172
-SHA1: 44e7688a94e8efd187ac249587948fa413070c2b
-SHA256: f02852535f6807f7c1efaa2c191b2bdc79d7dd233cfde51e515c344e66fc1943
-SHA512: 4a954a7cd49b52eb05c453ce5fb233b0bfeec5e4193242da638f0d12cf82a124a21469678a63f4b855b7a2df0caff2e38fda0ef8a8024ad7f9ce063c4fddb568
-Description: Puresteel light KDE artwork, SDDM, icons and wallpapers
- Puresteel maintained distribution component, upgradable through APT.
+Depends: systemd-sysv, network-manager, flatpak, zram-tools, puresteel-platform (>= 2.0.0+git20261216150500.c01fea885743-1)
+Filename: pool/main/p/puresteel-base/puresteel-base_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 632
+MD5sum: 85be26befa21a07860f2c1c9fa239b6a
+SHA1: 4e6bec32b89a9f730c2ecef83e138f92b9996eaf
+SHA256: 7b9c6f1f5e5ad11eabc65420eb559981d9bd8be3a99d34a23bfa8e0e9368e165
+SHA512: e002ccb024c8f10307c57c78512369c5e732a3cc3f4a54b95373a7e0e97cc8c21080928e57f2aaa9c5a4c55e120729941f3a275dd83940863e9aa353ef8e9565
+Description: Puresteel base system
+ Puresteel component metapackage used to keep the distribution roles explicit.
 
 Package: puresteel-branding
 Architecture: all
@@ -59,6 +43,22 @@ MD5sum: 46fd550a48db970f1cb9a28f52091f00
 SHA1: 33b88f3362d5ee57a4c13f0e4964754aa7a935f2
 SHA256: 84b50aebdb80662c8b3781f6807346d88d9152a5c2ce97a591c890d8639e7e17
 SHA512: 6b59b845d75268243d374890040ab567ea060efbbdf695c5e5da9b47910cfc7f7458ee72ef45d95c7f4b3ff791d248ebc5724ac6a6c8c0dcf54d8f1d59ad53bf
+Description: Puresteel light KDE artwork, SDDM, icons and wallpapers
+ Puresteel maintained distribution component, upgradable through APT.
+
+Package: puresteel-branding
+Architecture: all
+Version: 2.0.0+git20261216150500.c01fea885743-1
+Priority: optional
+Section: admin
+Maintainer: Puresteel Project <repo@puresteel.local>
+Depends: breeze, kf6-breeze-icon-theme, sddm-theme-breeze
+Filename: pool/main/p/puresteel-branding/puresteel-branding_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 620512
+MD5sum: bed4712d39de53539ad99cd88d3014c3
+SHA1: 26f2bbf39c3500eaa4538f0fc9600720159f167d
+SHA256: f5e28dfcd7c73a298728fd20289a4b7b6535b766370e6dc6585e794e97d415f8
+SHA512: 101cf667f8c3d97be3c1536ea3f797b2898de19cb874800fb00768bfe8fde7e419f84850718ae42fd74d5b27c05fcfcd3226f8137c0033b90a9819600545056a
 Description: Puresteel light KDE artwork, SDDM, icons and wallpapers
  Puresteel maintained distribution component, upgradable through APT.
 
@@ -82,24 +82,6 @@ Description: Puresteel system management center
 
 Package: puresteel-center
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
-Priority: optional
-Section: admin
-Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: python3, python3-apt, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, polkitd, pkexec, flatpak, pciutils, dkms, mesa-utils, vulkan-tools, vainfo
-Recommends: switcheroo-control, power-profiles-daemon
-Filename: pool/main/p/puresteel-center/puresteel-center_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 126236
-MD5sum: 425a1d29a2f131bc4434e2e3aee22e05
-SHA1: b4d38f2fef3be72e1497dabac4e69b0a458c5e89
-SHA256: ba231a911f46357365b9de84a9d47686cbb0dd49c645fc02231e76e11aa16ec6
-SHA512: fb8515b367c001be34af0769a8a36c4d42df07b85ac64c348527d54d11ca810264db1f81954e70ba21bdb6674367dd8cad81908c750af9bfbc539ade9313b752
-Description: Puresteel system management center
- Puresteel Center manages updates, applications, graphics drivers,
- profiles, software sources, backups and system reports from Plasma.
-
-Package: puresteel-center
-Architecture: all
 Version: 2.0.0+git20261121065121.24c47604c6a3-1
 Priority: optional
 Section: admin
@@ -116,21 +98,23 @@ Description: Puresteel system management center
  Puresteel Center manages updates, applications, graphics drivers,
  profiles, software sources, backups and system reports from Plasma.
 
-Package: puresteel-creator
+Package: puresteel-center
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
-Section: metapackages
+Section: admin
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: ffmpeg, flatpak
-Filename: pool/main/p/puresteel-creator/puresteel-creator_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 592
-MD5sum: 19a5e768e069903e06b0be6009e4c7a4
-SHA1: eb949717fcda423abe7cd237f084372d374aa1df
-SHA256: aa1e16b37084660a0e074f66193235f0e5fdd8684eb24f1270b73beb7f0cedc1
-SHA512: 10f7d1cc9017330ce5f555d226e3f0ab6d841e6ee451293049d8c6ed5cc53b8ecda8dbcdd93594dc1f5c256ee89f328e75893011fcca9a07ffcf972f629da467
-Description: Puresteel creator stack
- Puresteel component metapackage used to keep the distribution roles explicit.
+Depends: python3, python3-apt, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtwidgets, polkitd, pkexec, flatpak, pciutils, dkms, mesa-utils, vulkan-tools, vainfo
+Recommends: switcheroo-control, power-profiles-daemon
+Filename: pool/main/p/puresteel-center/puresteel-center_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 126118
+MD5sum: 6d1d9790b862f26f16139db4853ea42e
+SHA1: 46c814136b3513f336f09bf12b421d138fadd38a
+SHA256: 4d12e113aaeb27005b073ce2d89545feb1e1e8625652e7a12faef381d8e790a3
+SHA512: 4aa6d96cfbdc0c06e3e45287f994d3e9dc230d8a3c30888b6d174798a951ee8cfc4426cefc1998c47132da2f5f79de14dfdf04e0268cec55e27dd029362356fa
+Description: Puresteel system management center
+ Puresteel Center manages updates, applications, graphics drivers,
+ profiles, software sources, backups and system reports from Plasma.
 
 Package: puresteel-creator
 Architecture: all
@@ -148,21 +132,21 @@ SHA512: 7cd82b8de326b3dee32273562c7b8f7297a92b7aef6d06130a995477f6e8ad445712b579
 Description: Puresteel creator stack
  Puresteel component metapackage used to keep the distribution roles explicit.
 
-Package: puresteel-default-settings
+Package: puresteel-creator
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
-Section: admin
+Section: metapackages
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: puresteel-branding (>= 2.0.0+git20261114074349.92eb0310fec5-1), sddm, plasma-desktop, fish
-Filename: pool/main/p/puresteel-default-settings/puresteel-default-settings_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 2056
-MD5sum: 54f8db4d130b209e2bf6a869fcf54d89
-SHA1: d2393536d7f1efbb818d63dcf2446ce22d91b27e
-SHA256: 3371b222605bae02907ec48debec192499cf898cdfe4ec80ad9cd398f3409db8
-SHA512: aa5ca9652cd8eb8207150e6b3229a81d1689c37f6c99f5c1461f5983e6d66b58672022afdf4cd5c5694d3d5523d3f2191cec7707bf394da133442217955956bb
-Description: Puresteel Plasma, terminal and memory defaults
- Puresteel maintained distribution component, upgradable through APT.
+Depends: ffmpeg, flatpak
+Filename: pool/main/p/puresteel-creator/puresteel-creator_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 588
+MD5sum: 86c0f786b2050d1b25965a7cc6bd563e
+SHA1: 70cb928913c56efa8321ef1efe3e52f848386c55
+SHA256: 395054b261e1e04561c72cfdccaf026ffb1e6e5a344b4ace409349da3258da01
+SHA512: 03ec1324eb690b4dafc5efd543ccb7efdff812d8d5fa1d9bf02ffde1fea9e1f07a6f82c94063c2a2120f3716e370529a6dfbc15734176f3c168b15d4fb486350
+Description: Puresteel creator stack
+ Puresteel component metapackage used to keep the distribution roles explicit.
 
 Package: puresteel-default-settings
 Architecture: all
@@ -180,21 +164,21 @@ SHA512: 253cae715d468af934eeed46b37ebc91de4e86186981acdc0f36082f0d6e0610b9276544
 Description: Puresteel Plasma, terminal and memory defaults
  Puresteel maintained distribution component, upgradable through APT.
 
-Package: puresteel-desktop
+Package: puresteel-default-settings
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
-Section: metapackages
+Section: admin
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: plasma-desktop, plasma-workspace, kwin-wayland, kwin-x11, sddm, plasma-nm, plasma-pa, libpam-kwallet5, puresteel-branding (>= 2.0.0+git20261114074349.92eb0310fec5-1), puresteel-default-settings (>= 2.0.0+git20261114074349.92eb0310fec5-1), puresteel-recovery (>= 2.0.0+git20261114074349.92eb0310fec5-1)
-Filename: pool/main/p/puresteel-desktop/puresteel-desktop_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 688
-MD5sum: 5138fdbbd8d0ccf18c29a1f0ad422b1b
-SHA1: 7ccd87fa9bd3414c0ecab6c371d234446202661f
-SHA256: c48128078946cea283eba71142041097692d8ef2bfaeac0e4a3ab17f468f09c8
-SHA512: ab953e705cc59a288e49bfe4afe46033d21ab75f9fddfde63fce6fafe782a873e2cb08fa84d350f3c22b3ddd182ddba4d8afaeb7573405e9c100d39d8dc97e20
-Description: Puresteel minimal KDE Plasma desktop
- Puresteel component metapackage used to keep the distribution roles explicit.
+Depends: puresteel-branding (>= 2.0.0+git20261216150500.c01fea885743-1), sddm, plasma-desktop, fish
+Filename: pool/main/p/puresteel-default-settings/puresteel-default-settings_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 2058
+MD5sum: 023605377a2781161c81c2e4478c5128
+SHA1: 4784582a5e2ba6b04258530a03493e7673e96e29
+SHA256: 8cabc280ef82880645daade91193504f5ad9466efd7dbe0a87c9ac8b4b416402
+SHA512: f41359aa9c20633f9e76c1b216c5a50410bc92734ae411baa486515e089a993cbbe5070acf1341c7f8682baa07d62ee5726fb7e77033df4c7b5aa47124d8cb8e
+Description: Puresteel Plasma, terminal and memory defaults
+ Puresteel maintained distribution component, upgradable through APT.
 
 Package: puresteel-desktop
 Architecture: all
@@ -212,20 +196,20 @@ SHA512: 8c093ff40f2a7ffd481339614d21a65a3dd1890c387fc4cf1b826c99f8c1dc6d3e49c509
 Description: Puresteel minimal KDE Plasma desktop
  Puresteel component metapackage used to keep the distribution roles explicit.
 
-Package: puresteel-developer
+Package: puresteel-desktop
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
 Section: metapackages
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: build-essential, git, curl
-Filename: pool/main/p/puresteel-developer/puresteel-developer_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 602
-MD5sum: 1bd6f2aef394f2331ff6ba0dd401bb38
-SHA1: 351119b5a28a584825e2fb7dc0305389711810bb
-SHA256: 5150aa124b60cadabe1e264c0d4b84e52cd3f3b8596151389abe874805edbb79
-SHA512: 0c9c819ed0048fac48f0bad95ac8c0421625c186a6effec398e4395c817ff039ac442908cb9c5354033826d8ea37e88944ea3fc47f9b098617b526d135ac1dc1
-Description: Puresteel developer stack
+Depends: plasma-desktop, plasma-workspace, kwin-wayland, kwin-x11, sddm, plasma-nm, plasma-pa, libpam-kwallet5, puresteel-branding (>= 2.0.0+git20261216150500.c01fea885743-1), puresteel-default-settings (>= 2.0.0+git20261216150500.c01fea885743-1), puresteel-recovery (>= 2.0.0+git20261216150500.c01fea885743-1)
+Filename: pool/main/p/puresteel-desktop/puresteel-desktop_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 686
+MD5sum: f881c07eac612e4b4ed40cc8417df5c3
+SHA1: 83817d81c396c58f864f7d66d11db6b35ef932b0
+SHA256: 7a25ae786b2902434553d03788534c30726372bdf23011085f2d212ffa73f5fb
+SHA512: 16dbf104d3c3e1f30a54bc8117d14881d65397830f7c88df70aa6473f7cec3b086858e2c2d8a9563f8ad3a476927269e08f86cecb30212b818c5ae7cd2c3397a
+Description: Puresteel minimal KDE Plasma desktop
  Puresteel component metapackage used to keep the distribution roles explicit.
 
 Package: puresteel-developer
@@ -244,20 +228,20 @@ SHA512: ef692936917245ee60a8b3445ef5f1b3730980653dac9f8f9bc62e1e4dd9c1c61a94772f
 Description: Puresteel developer stack
  Puresteel component metapackage used to keep the distribution roles explicit.
 
-Package: puresteel-gaming
+Package: puresteel-developer
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
 Section: metapackages
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: steam-installer, steam-libs-i386, wine, winetricks, gamemode, mangohud, libvulkan1:i386, mesa-vulkan-drivers:i386, libgl1-mesa-dri:i386
-Filename: pool/main/p/puresteel-gaming/puresteel-gaming_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 668
-MD5sum: b6db0e9fbdeea785f429d7ce5c67dfc1
-SHA1: e967d5ca074b97a63a8133327e7519b15ba0776d
-SHA256: 33272552bd28e6cf70bf2db6a65836a9b92eba8b7fb40a404087b0fcc5981a47
-SHA512: 05a12e1ac228ed5cb510b7fe9e64464fcfc58f7bc17398e2aa0853e118ae8a4dad966e193f63f3fce5b1305db946de4d795df2fd9b21182b187d3c9137411370
-Description: Puresteel gaming stack
+Depends: build-essential, git, curl
+Filename: pool/main/p/puresteel-developer/puresteel-developer_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 600
+MD5sum: d54d9c878a1b6edd706915033caf582c
+SHA1: 3bc3a2bb6d7086a39d22b41767f072bbe9b959a0
+SHA256: d2bcd616bb6b34c07dbf146de52c4322e0efd69d25c7fc7267800bdd9fb5166b
+SHA512: a1fff89672bb0237353943a0d5db93418dfa1b077814e959c918885d4f2366a9e6878ebc09b26d0e33160de1bb3d84cd0150b9fc41835ae7753e87f31d163078
+Description: Puresteel developer stack
  Puresteel component metapackage used to keep the distribution roles explicit.
 
 Package: puresteel-gaming
@@ -276,21 +260,21 @@ SHA512: 162417c4fe97556689b263a7b35c3d729a0ac9511d91aa01ff77d640736b2162f962b2c6
 Description: Puresteel gaming stack
  Puresteel component metapackage used to keep the distribution roles explicit.
 
-Package: puresteel-platform
+Package: puresteel-gaming
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
-Section: admin
+Section: metapackages
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, puresteel-center (>= 2.0.0+git20261114074349.92eb0310fec5-1), polkitd, pkexec, pciutils
-Filename: pool/main/p/puresteel-platform/puresteel-platform_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 22390
-MD5sum: df2bbb5a74fab7c1939af8b2831960a3
-SHA1: 3bac73b115a62243ec9806476f125c93aa7ab7fe
-SHA256: dfeba92fa0e4ad32e5b6bb6488c9cdab67ec9c93bfe17e5f4e16c16cff29e55d
-SHA512: e3a30e615711709cbe96822598f55f45eb16af04e555f21dc43a6eb87d750de223c25296a582b7ddb30ca3a601fc8285e50eee7bfca1f371d01059471f65ca5f
-Description: Puresteel tools, welcome, doctor and system control
- Puresteel maintained distribution component, upgradable through APT.
+Depends: steam-installer, steam-libs-i386, wine, winetricks, gamemode, mangohud, libvulkan1:i386, mesa-vulkan-drivers:i386, libgl1-mesa-dri:i386
+Filename: pool/main/p/puresteel-gaming/puresteel-gaming_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 660
+MD5sum: 8c8a4a1b77b7fada06d6b8452fa1f94d
+SHA1: 9dfd01be95929efc505af6d875a4ae590356c0de
+SHA256: f44c0fc70882cef857aa116e7307d0927433f76dad04e2cb1714f789126d998d
+SHA512: 3986897ccd55adf9f98da8fce5000b47220c10ebb786043122d0297bad7c380cfe5eacf1ad8ef5e5f000533b32ebbae26c5fe620dc9392be74d3a07958bbdc7f
+Description: Puresteel gaming stack
+ Puresteel component metapackage used to keep the distribution roles explicit.
 
 Package: puresteel-platform
 Architecture: all
@@ -308,20 +292,20 @@ SHA512: a9b64ef1294c0a33485a173a13be75c606ecbbe6764f37d43a0d8c2c8fead5b802bfa586
 Description: Puresteel tools, welcome, doctor and system control
  Puresteel maintained distribution component, upgradable through APT.
 
-Package: puresteel-recovery
+Package: puresteel-platform
 Architecture: all
-Version: 2.0.0+git20261114074349.92eb0310fec5-1
+Version: 2.0.0+git20261216150500.c01fea885743-1
 Priority: optional
 Section: admin
 Maintainer: Puresteel Project <repo@puresteel.local>
-Depends: puresteel-platform (>= 2.0.0+git20261114074349.92eb0310fec5-1), timeshift, initramfs-tools, grub-common
-Filename: pool/main/p/puresteel-recovery/puresteel-recovery_2.0.0+git20261114074349.92eb0310fec5-1_all.deb
-Size: 3514
-MD5sum: 93ebb621776a9ae0ccd797d2eccd5731
-SHA1: de53eb7e9d5c04faa7b190d2c410078472d94f8b
-SHA256: 1af55db8c44ba7c94b37417e009b1c016319b4ab959d6078fcdb80940e1bedfd
-SHA512: 6d9d05dd7ed6850ffd15df1b9dadb7cca22bf5da1a94d91ef1eee741df5c2398c45afd9994598d8f534cffd97fb68ea505d4c1d32715f1614b698bfbe83a8cf6
-Description: Puresteel recovery console and rollback
+Depends: python3, python3-gi, gir1.2-gtk-3.0, puresteel-center (>= 2.0.0+git20261216150500.c01fea885743-1), polkitd, pkexec, pciutils
+Filename: pool/main/p/puresteel-platform/puresteel-platform_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 22386
+MD5sum: b49350deb321376b04e1894c84da0c48
+SHA1: ce754e277dcef48069ae0fe8d82051921a378813
+SHA256: 9982d7b8ae232f822387bf2a5772c61758b217d3bd4e87dd29c6538563a938a0
+SHA512: 3822e5d79ce5b2343149a597c21746cc5e9671721cb62e135a33dd3960a0240a36a016a81655e8f18698cd3685197a49abae8a39a12761817125697e42d7295a
+Description: Puresteel tools, welcome, doctor and system control
  Puresteel maintained distribution component, upgradable through APT.
 
 Package: puresteel-recovery
@@ -337,6 +321,22 @@ MD5sum: c19c4e918879a061426e0030c19b4f8d
 SHA1: 9903e8856ae1fbbccdb78ce1f6df034b13894cd2
 SHA256: 6aee2091214a37817fede0d0632356f550eed9264cad170bd9e9042363261841
 SHA512: ee91390c8e56d20931fc81c51570abd7694b068fdde546cdba20ef03cd6c57c9c44507bd58a14a5bdfbb4da711b4ec5bee5ca2b3b2554795e5f20d456d22a3d0
+Description: Puresteel recovery console and rollback
+ Puresteel maintained distribution component, upgradable through APT.
+
+Package: puresteel-recovery
+Architecture: all
+Version: 2.0.0+git20261216150500.c01fea885743-1
+Priority: optional
+Section: admin
+Maintainer: Puresteel Project <repo@puresteel.local>
+Depends: puresteel-platform (>= 2.0.0+git20261216150500.c01fea885743-1), timeshift, initramfs-tools, grub-common
+Filename: pool/main/p/puresteel-recovery/puresteel-recovery_2.0.0+git20261216150500.c01fea885743-1_all.deb
+Size: 3508
+MD5sum: 7ce7f50e80c1928d01dcd6a14cc3a068
+SHA1: cc82b6a61cf434934aca31489dbf146b5dae29d8
+SHA256: e17b05eb7e93d70abd42655509fe66cc266f4b5ca614364b4211a21ddc48c01e
+SHA512: b294ebc75d1ab6720a548169c25af05623534b11510819f63fc89c5a5946874004f37394668ca82082a822dccdb36780485ff2127b3043513c52c4b76f763d70
 Description: Puresteel recovery console and rollback
  Puresteel maintained distribution component, upgradable through APT.
 
