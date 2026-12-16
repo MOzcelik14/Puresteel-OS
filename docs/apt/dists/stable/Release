@@ -1,24 +1,24 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Sat, 21 Nov 2026 07:25:18 +0000
+Date: Wed, 16 Dec 2026 15:44:58 +0000
 Description: Puresteel package repository
 Label: Puresteel
 Origin: Puresteel
 Suite: stable
 MD5Sum:
- b7f2c188be8f1795b189c7b932034a82              188 Release
- 6d6624fa9a1c37541429e789981759ce            18120 main/binary-amd64/Packages
- b7dfffb73b0715d7161b3c6a72b3e4d7             5134 main/binary-amd64/Packages.gz
+ b4785e32a4496272c2a0a85ee965e1bc              188 Release
+ 9f3395a0cf57eeb6f8086c503b0240ac            18120 main/binary-amd64/Packages
+ 30aa8226fed7074a508e33cc9fd5bc1e             5127 main/binary-amd64/Packages.gz
 SHA1:
- ef7d3530ba95007174f0c0d3682287ea537ee902              188 Release
- 02bd671d668e12a764e198d65241449ea6c4888d            18120 main/binary-amd64/Packages
- 91d1bc5a36ed01406416e2455bf27af30930bf0f             5134 main/binary-amd64/Packages.gz
+ 075a9762a95ac7fb6ff86dae1a7665628a175bc8              188 Release
+ 22fd054081c82ac6deff89c1c6d8bdf98f7c409a            18120 main/binary-amd64/Packages
+ 7992fa15695799ea49eb1743971cfae47136b03a             5127 main/binary-amd64/Packages.gz
 SHA256:
- c8cb46b548f2535904da8801839188014b6a2f5abe9d6ea5920c2241251ed476              188 Release
- ae53eba8e2163434dacdf0f33cd410deed06642ae53ac586cccde8765fc5ee67            18120 main/binary-amd64/Packages
- 14c38bea2faad3eaa83f9e122a85324ee66d3079dcd18f4875a02521015fb08d             5134 main/binary-amd64/Packages.gz
+ a1eaaa040d1020451dea0da6e24e6333e6fa719ff6682f91f87efa78c018526c              188 Release
+ 542d833bbd0348c7d5a17e7d42564acab74c01aef1ba889d846e694538ee0261            18120 main/binary-amd64/Packages
+ 019471455d15c1764cd93947485c92de81e54379016ea46461d4421e52a93eab             5127 main/binary-amd64/Packages.gz
 SHA512:
- ec9e44822b37af2e9867cc917d184416ebfdec70d2495adeb2acfc1d4d44de0c6581dbb5942254f8843cd93155e2e4b4b0c8c5813bd5c5f43e46d0513347c285              188 Release
- d682552776969f3bbf2059e19bf56789435c4205e3b299a09733a8cdb692f3d88b0a63901f3d1d54e93f418a63f04b7ff4ea0ae1bb2099c8e0f37731d7014a98            18120 main/binary-amd64/Packages
- 5999562558335458bfd294a4bc22273b1782b344e0ea670c7a75e2079c8954ed9144d697b7ee9a27de14ac2d36bb3570d17ecfc75c7f998f7a69df0a37356e51             5134 main/binary-amd64/Packages.gz
+ 068516e8fcf7620513b31933f5bfb5918518075f230b271b50728de14266222ea7f1776208ccf700609e21c2c750ca44cf9c52169aa2810f8a9dfea060fec6f8              188 Release
+ 768916efa5c0f26128f3bf384043ba3fddbdecd1419c8951eb7e09f83efa4423e4dd8e254080cbb29d1df0c65e04db9610561a7b078aceeec3100e7f1b3d0fe7            18120 main/binary-amd64/Packages
+ 34aa565e77aca7fffcbe54f757af7d42c3e8dd6483d6adf8a4bee939e3b1fc6e2dbaa5e4c7b4febcff24ac1ef2052ecc352fd50b6c8599184600fb063670f0b5             5127 main/binary-amd64/Packages.gz
